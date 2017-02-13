@@ -4,5 +4,16 @@ At the moment there is a simple user authentification with username and password
 
 GUI of table view and drawings viewer is experimental and will change.
 
+Screenshot:
+
 ![screenshot table and drawings viewer](<http://i.imgur.com/k5uKu5K.png>)
+
+# Table of content:
+
+* Overview of ArchDesignDB database structure
+* Browser handling and bookmarks
+* Window tiles
+* Path and table view
+* Drawings view
+
 
