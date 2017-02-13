@@ -4,5 +4,5 @@ At the moment there is a simple user authentification with username and password
 
 GUI of table view and drawings viewer is experimental and will change.
 
-![screenshot table and drawings viewer](http://www.freeimagehosting.net/upl.php)
+![screenshot table and drawings viewer](<http://i.imgur.com/k5uKu5K.png>)
 
